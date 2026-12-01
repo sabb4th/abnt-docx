@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Rendered & temporary verification outputs
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.log
+*.tmp
+*.bak
+*_verify/
+render_out/
+tmp/
+temp/
+
+# Generated sample / test output documents
+*-ABNT.docx
+*-out.docx
+tmp_*.docx
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~

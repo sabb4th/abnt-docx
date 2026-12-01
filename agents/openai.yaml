@@ -1,0 +1,4 @@
+interface:
+  display_name: "ABNT DOCX"
+  short_description: "Formata, cria e audita arquivos Word (.docx) nas normas ABNT"
+  default_prompt: "Use $abnt-docx para auditar, formatar ou criar este documento .docx segundo as normas ABNT vigentes."
